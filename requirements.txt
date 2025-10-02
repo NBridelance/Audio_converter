@@ -1,0 +1,9 @@
+# Aucune dépendance externe requise
+# L'application utilise uniquement des modules Python standard:
+# - tkinter (inclus avec Python)
+# - subprocess
+# - threading
+# - pathlib
+
+# Dépendance système requise:
+# - ffmpeg (doit être installé et dans le PATH)
